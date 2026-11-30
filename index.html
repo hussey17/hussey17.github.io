@@ -199,13 +199,28 @@
       </article>
 
       <article class="item">
+        <h4 class="item-title">Characterizing Security Transitions in Agent Skill Releases</h4>
+        <p class="authors">Ammara Haroon, <span class="me">Hassaan Tayyab</span>, Malaika Batool, <a class="person" href="https://scholar.google.com/citations?user=2OjeYCoAAAAJ" target="_blank" rel="noopener">Abdul Ali Bangash</a></p>
+        <ul class="tags" aria-label="Research areas">
+          <li class="i-ai4se">AI for Software Engineering</li>
+          <li class="i-ese">Empirical Software Engineering</li>
+        </ul>
+        <p class="meta venue">Manuscript in preparation</p>
+        <p class="meta">Supervised by <a class="person" href="https://scholar.google.com/citations?user=2OjeYCoAAAAJ" target="_blank" rel="noopener">Dr.&nbsp;Abdul Ali Bangash</a> (<a class="inst" href="https://sbasse.lums.edu.pk/department-of-computer-science" target="_blank" rel="noopener">LUMS</a>)</p>
+        <details>
+          <summary>Details</summary>
+          <p>Developers customize coding agents such as Claude Code and Codex with skills: directories of natural-language instructions, optionally with scripts, that an agent follows on the user's machine. Registries such as ClawHub publish skills as versioned releases, so a single update can give an agent new commands to run. Prior security audits examined individual skill versions; we instead study what changes between consecutive releases. We curate 138,259 pairs of consecutive releases from 32,025 ClawHub skills, treat suspicious and malicious scan labels as flagged, and classify each pair as flag-inducing (clean to flagged), flag-fixing (flagged to clean) or neutral. We manually categorize a sample of release changes to find which types accompany the introduction or removal of security flags, then classify releases as corrective, adaptive or perfective to relate their maintenance purpose to these transitions. The goal is to help skill users and registry maintainers prioritize updates for security review, and to help authors identify changes that warrant additional checks.</p>
+        </details>
+      </article>
+
+      <article class="item">
         <h4 class="item-title">Depends on What? An Empirical Study of Dependency Injection in FastAPI</h4>
-        <p class="authors">Zain Ahmed Khan, Yahya Ahmad, <span class="me">Hassaan Tayyab</span>, <a class="person" href="https://scholar.google.com/citations?user=jRO5wwcAAAAJ" target="_blank" rel="noopener">Shamsa Abid</a>, <a class="person" href="https://scholar.google.com/citations?user=2OjeYCoAAAAJ" target="_blank" rel="noopener">Abdul Ali Bangash</a></p>
+        <p class="authors">Zain Ahmed Khan, Yahya Ahmad, <span class="me">Hassaan Tayyab</span>, <a class="person" href="https://scholar.google.com/citations?user=2OjeYCoAAAAJ" target="_blank" rel="noopener">Abdul Ali Bangash</a></p>
         <ul class="tags" aria-label="Research areas">
           <li class="i-ese">Empirical Software Engineering</li>
         </ul>
         <p class="meta venue">To be submitted to EASE 2027, Technical Track</p>
-        <p class="meta">Supervised by <a class="person" href="https://scholar.google.com/citations?user=2OjeYCoAAAAJ" target="_blank" rel="noopener">Dr.&nbsp;Abdul Ali Bangash</a> (<a class="inst" href="https://sbasse.lums.edu.pk/department-of-computer-science" target="_blank" rel="noopener">LUMS</a>) and <a class="person" href="https://scholar.google.com/citations?user=jRO5wwcAAAAJ" target="_blank" rel="noopener">Dr.&nbsp;Shamsa Abid</a> (Postdoc, <a class="inst" href="https://computing.smu.edu.sg/" target="_blank" rel="noopener">SMU</a>)</p>
+        <p class="meta">Supervised by <a class="person" href="https://scholar.google.com/citations?user=2OjeYCoAAAAJ" target="_blank" rel="noopener">Dr.&nbsp;Abdul Ali Bangash</a> (<a class="inst" href="https://sbasse.lums.edu.pk/department-of-computer-science" target="_blank" rel="noopener">LUMS</a>)</p>
         <details>
           <summary>Details</summary>
           <p>FastAPI ships with a built-in dependency injection (DI) system, yet little is known about how developers wire dependencies in practice or what that wiring costs at runtime. We mine about 5,000 candidate FastAPI repositories from GitHub and use static analysis to classify each application into one of four DI strategies: FastAPI's native DI, an external DI container, manual DI or no DI, along with the constructs and libraries used within each. We then extract structural properties of the dependency wiring for every endpoint, such as the number of dependencies it reaches, synchronous providers on its request path, chain depth and dependency lifecycle. Finally, we test whether these properties predict runtime cost: we calibrate a cost model on controlled applications, pre-register predicted rankings of routes in real applications, and compare them with measured dependency-resolution times. The goal is evidence on which DI patterns carry runtime cost, and a static estimate that developers and tools can use without load testing.</p>
