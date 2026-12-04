@@ -22,6 +22,32 @@
 
   --serif: Georgia, "Times New Roman", serif;
   --sans: "Segoe UI", -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif;
+
+  color-scheme: light;
+}
+
+/* Dark theme: set by theme.js (system setting by default, or the header toggle).
+   Screen only, so printing always uses the light colours. */
+@media screen {
+  :root[data-theme="dark"] {
+    --accent: #5cc4b8;
+    --accent-hover: #8fdad1;
+    --text: #e3e5e8;
+    --muted: #aab1bb;
+    --meta: #9ea6b0;
+    --rule: #34383e;
+    --bg: #17191c;
+    --status-bg: #1f2e2c;
+
+    --css-fg: #8db7f0;   --css-bg: #1a2433;
+    --hcai-fg: #c3a7f2;  --hcai-bg: #251e33;
+    --ai4se-fg: #e9b46e; --ai4se-bg: #2d2416;
+    --ese-fg: #f2909e;   --ese-bg: #331b20;
+
+    color-scheme: dark;
+  }
+  /* Soften the portrait slightly so it doesn't glare against the dark page */
+  :root[data-theme="dark"] .portrait { filter: brightness(0.92); }
 }
 
 *,
@@ -78,6 +104,7 @@ a.inst { font-weight: 600; }
   color: var(--text);
   margin: 0;
 }
+.site-name { margin-right: auto; }
 .site-name a { color: inherit; }
 .site-name a:hover { text-decoration: none; }
 .site-nav ul {
@@ -85,6 +112,29 @@ a.inst { font-weight: 600; }
   list-style: none; margin: 0; padding: 0;
   font-size: 13.5px;
 }
+
+/* Light/dark toggle: last item in the header, top right.
+   Hidden until theme.js runs, so it never shows as a dead button. */
+.theme-toggle {
+  display: none;
+  align-self: center;
+  width: 30px; height: 30px;
+  margin: -4px -6px -4px -4px;   /* bigger tap target without shifting the layout */
+  padding: 0;
+  border: 0; border-radius: 6px;
+  background: transparent;
+  color: var(--muted);
+  cursor: pointer;
+  place-items: center;
+}
+:root[data-theme] .theme-toggle { display: grid; }
+.theme-toggle:hover { color: var(--accent); background: color-mix(in srgb, var(--accent) 10%, transparent); }
+.theme-toggle:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.theme-toggle svg { width: 18px; height: 18px; display: block; }
+/* Show the moon in light mode (go dark) and the sun in dark mode (go light) */
+.theme-toggle .icon-sun { display: none; }
+:root[data-theme="dark"] .theme-toggle .icon-sun { display: block; }
+:root[data-theme="dark"] .theme-toggle .icon-moon { display: none; }
 
 /* ---------- Sections ---------- */
 main section {
@@ -276,7 +326,9 @@ h3.item-title { text-transform: none; letter-spacing: 0; color: var(--text); }
 
 /* ---------- Mobile ---------- */
 @media (max-width: 640px) {
-  .header-inner { flex-direction: column; gap: 6px; }
+  /* Name and toggle share the top row; nav wraps underneath */
+  .header-inner { gap: 6px 12px; }
+  .site-nav { order: 3; flex-basis: 100%; }
   .about { grid-template-columns: 1fr; gap: 14px; }
   .snapshot { grid-template-columns: 1fr; gap: 22px; }
   .news li { grid-template-columns: 1fr; }
@@ -286,6 +338,6 @@ h3.item-title { text-transform: none; letter-spacing: 0; color: var(--text); }
 }
 
 @media print {
-  .site-nav, .skip-link, .site-footer a { display: none; }
+  .site-nav, .skip-link, .site-footer a, .theme-toggle { display: none !important; }
   details > p, details > ul { display: block; }
 }
