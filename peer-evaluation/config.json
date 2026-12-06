@@ -1,0 +1,24 @@
+{
+  "course": "CS 365: AI-Driven Software Engineering",
+  "submitUrl": "https://script.google.com/macros/s/AKfycbwdHHXBCGzBqZageRGcVm9OXiukUa0ksT2Y-RZSKrf0QEmcc3gfwvuZq0jPdU6mL9Ox7g/exec",
+  "groupSize": { "min": 2, "max": 5 },
+  "roll": { "pattern": "^[0-9]{8}$", "hint": "8 digits, e.g. 26100123" },
+  "description": { "minWords": 15, "maxWords": 400 },
+  "projects": [
+    { "id": "langchain-practices", "name": "LangChain Practices", "title": "LangChain best practices" },
+    { "id": "pr-review-cost", "name": "PR Review Cost", "title": "PR Review Cost" },
+    { "id": "build-failure-prediction", "name": "Build Failure Prediction", "title": "On the Conclusion Validity of Build Failure Prediction Techniques on Varying Batching Mechanisms" },
+    { "id": "gso-trajectory-mining", "name": "GSO Trajectory Mining", "title": "GSO process/trajectory mining: cost and failure analysis" },
+    { "id": "ai-developers-workflow", "name": "AI Developers' Workflow", "title": "AI developers' workflow" },
+    { "id": "mining-leaderboards", "name": "Mining Leaderboards", "title": "Promises and Perils of Mining Leaderboards" },
+    { "id": "mufti-hci4d", "name": "Mufti Lens (HCI4D)", "title": "Understanding Technology from the Lens of a Mufti: Design Guidelines for HCI4D" },
+    { "id": "misaligned-skill-intent", "name": "Misaligned Skill Intent", "title": "Finding misaligned skill intent across GitHub contributors" },
+    { "id": "developers-prompting", "name": "Developers Prompting Practices", "title": "Developers' prompt engineering practices" },
+    { "id": "skillspector", "name": "Skillspector", "title": "Analyzing the Skillspector in the Wild" },
+    { "id": "skill-commit-taxonomy", "name": "Skill Commit Taxonomy", "title": "Skill commit change taxonomy" },
+    { "id": "vision-hierarchies", "name": "Vision Hierarchy Recovery", "title": "Context Engineering for Recovering Vision Hierarchies" },
+    { "id": "fastapi-di", "name": "FastAPI Dependency Injection", "title": "FastAPI Dependency Injection patterns" },
+    { "id": "jit-vulnerability", "name": "JIT Vulnerability Prediction", "title": "JIT vulnerability prediction" },
+    { "id": "skill-card-analysis", "name": "Skill-Card Analysis", "title": "Replicating \"The State of Documentation Practices of Third-Party Machine Learning Models and Datasets\" on Skills.md files on ClawHub" }
+  ]
+}
